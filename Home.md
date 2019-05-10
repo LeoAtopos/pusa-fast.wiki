@@ -1,3 +1,1 @@
-Welcome to the pusa-fast wiki!
-
-what what how when then
+菩萨请快一点
